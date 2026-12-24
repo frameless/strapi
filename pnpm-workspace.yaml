@@ -16,6 +16,8 @@ overrides:
   git-diff: 2.0.7
   "cross-spawn@6": 6.0.10
   "cross-spawn@7": 7.1.2
+  "@strapi/strapi>vite": 6.4.6
+  "@strapi/pack-up>vite": 6.4.6
 
 hoistPattern:
   - "*"
